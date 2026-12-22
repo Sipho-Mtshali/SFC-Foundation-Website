@@ -1,0 +1,61 @@
+/* Colour tokens matching the SFC Foundation logo (navy + gold) */
+:root {
+  --color-navy-950: #0c1f33;
+  --color-navy-900: #132d47;
+  --color-navy-800: #1b3d5f;
+  --color-navy-700: #26517a;
+  --color-navy-600: #3a6a99;
+  --color-navy-100: #e7eef5;
+  --color-gold-600: #b88a2e;
+  --color-gold-500: #d4a843;
+  --color-gold-400: #e3bf6a;
+  --color-gold-100: #f7eed7;
+  --color-paper: #f7f6f2;
+  --color-paper-2: #efede6;
+  --color-ink: #17232f;
+  --color-muted: #5d6b78;
+  --color-line: #e2ded4;
+
+  --font-display: "Source Serif 4", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 16.5px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-width: 320px;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.012em;
+  color: var(--color-navy-900);
+  line-height: 1.14;
+  margin: 0 0 0.5em;
+}
+
+p { margin: 0 0 1.1em; }
+p:last-child { margin-bottom: 0; }
+
+::selection { background: var(--color-gold-400); color: var(--color-navy-900); }
+:focus-visible { outline: 2px solid var(--color-gold-500); outline-offset: 3px; border-radius: 2px; }
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; cursor: pointer; }
+input, textarea, select { font: inherit; font-size: 16px; }
