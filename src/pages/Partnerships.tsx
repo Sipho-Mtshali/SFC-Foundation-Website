@@ -11,7 +11,6 @@ import {
 } from 'lucide-react'
 import { motion } from 'framer-motion'
 import PageHead from '../components/PageHead'
-import CtaBand from '../components/CtaBand'
 import ContactForm from '../components/ContactForm'
 
 const fadeUp = {
