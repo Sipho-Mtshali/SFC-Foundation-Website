@@ -231,11 +231,11 @@ export default function Layout() {
               <ul className="footer-links footer-contact">
                 <li>
                   <Mail size={14} aria-hidden="true" />
-                  <a href="mailto:info@sfcfoundation.org.za">info@sfcfoundation.org.za</a>
+                  <a href="mailto:skillsforchangefoundation@gmail.com">skillsforchangefoundation@gmail.com</a>
                 </li>
                 <li>
                   <Phone size={14} aria-hidden="true" />
-                  <a href="tel:+27000000000">+27 (0)00 000 0000</a>
+                  <a href="tel:+2776327488">+27 76 362 7488</a>
                 </li>
                 <li>
                   <MapPin size={14} aria-hidden="true" />

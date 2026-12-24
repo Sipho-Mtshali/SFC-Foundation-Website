@@ -23,13 +23,13 @@ const contactDetails = [
   {
     icon: Mail,
     label: 'Email',
-    value: 'info@sfcfoundation.org.za',
+    value: 'skillsforchangefoundation@gmail.com',
     note: 'Official email placeholder',
   },
   {
     icon: Phone,
     label: 'Phone',
-    value: '+27 (0)00 000 0000',
+    value: '+27 76 362 7488',
     note: 'Telephone placeholder',
   },
   {
