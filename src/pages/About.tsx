@@ -13,7 +13,6 @@ import {
 } from 'lucide-react'
 import { motion } from 'framer-motion'
 import PageHead from '../components/PageHead'
-import Placeholder from '../components/Placeholder'
 import CtaBand from '../components/CtaBand'
 
 const fadeUp = {

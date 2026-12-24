@@ -14,5 +14,4 @@ export const testimonials: Testimonial[] = [
     programme: "Digital Literacy",
     year: "2026",
   },
-  ...
 ]
